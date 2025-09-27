@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A Tu Servicio - Mantenimiento de PC</title>
+  <style>
+    /* ==== ESTILOS GENERALES ==== */
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #0a0a0a;
+      color: #e0e0e0;
+      line-height: 1.6;
+      scroll-behavior: smooth;
+    }
+
+    header {
+      background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+      padding: 2rem;
+      text-align: center;
+      color: #fff;
+      box-shadow: 0px 4px 20px rgba(0, 255, 255, 0.5);
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      text-shadow: 0 0 10px #0ff, 0 0 20px #0ff;
+      animation: glow 2s infinite alternate;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      color: #ccc;
+    }
+
+    @keyframes glow {
+      from { text-shadow: 0 0 10px #0ff; }
+      to { text-shadow: 0 0 20px #0ff, 0 0 30px #0ff; }
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      background: #111;
+      padding: 1rem 0;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    nav a {
+      color: #0ff;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #fff;
+      text-shadow: 0 0 8px #0ff;
+    }
+
+    /* ==== SECCIÓN HERO ==== */
+    .hero {
+      text-align: center;
+      padding: 4rem 2rem;
+      background: url('https://images.unsplash.com/photo-1581090700227-4c4f50b3cde5?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80') no-repeat center/cover;
+      color: #fff;
+      text-shadow: 0 0 8px #000;
+    }
+
+    .hero h2 {
+      font-size: 2.5rem;
+      text-shadow: 0 0 15px #0ff;
+      margin-bottom: 1rem;
+    }
+
+    /* ==== SERVICIOS ==== */
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 2rem;
+      padding: 3rem;
+    }
+
+    .service-card {
+      background: #1a1a1a;
+      border-radius: 12px;
+      padding: 2rem;
+      text-align: center;
+      box-shadow: 0 0 15px rgba(0, 255, 255, 0.2);
+      transition: 0.3s;
+      opacity: 0;
+      transform: translateY(50px);
+    }
+
+    .service-card.visible {
+      opacity: 1;
+      transform: translateY(0);
+      transition: all 0.8s ease;
+    }
+
+    .service-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 0 25px rgba(0, 255, 255, 0.6);
+    }
+
+    .service-card img {
+      width: 100px;
+      margin-bottom: 1rem;
+    }
+
+    .service-card h3 {
+      color: #0ff;
+      margin-bottom: 1rem;
+    }
+
+    /* ==== CONTACTO ==== */
+    .contact {
+      text-align: center;
+      padding: 3rem;
+      background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+      color: #fff;
+    }
+
+    .contact p {
+      margin: 0.5rem 0;
+      font-size: 1.2rem;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1rem;
+      background: #111;
+      color: #777;
+    }
+  </style>
+</head>
+<body>
+  <!-- ==== HEADER ==== -->
+  <header>
+    <h1>A Tu Servicio</h1>
+    <p>Mantenimiento de PC y Servicio Técnico</p>
+  </header>
+
+  <!-- ==== NAVEGACIÓN ==== -->
+  <nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#servicios">Servicios</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+
+  <!-- ==== HERO ==== -->
+  <section class="hero" id="inicio">
+    <h2>Soluciones rápidas y efectivas para tu PC</h2>
+    <p>Ensamblaje, reparación, instalación de sistemas operativos y más.</p>
+  </section>
+
+  <!-- ==== SERVICIOS ==== -->
+  <section class="services" id="servicios">
+    <div class="service-card">
+      <img src="https://cdn-icons-png.flaticon.com/512/906/906343.png" alt="Mantenimiento">
+      <h3>Mantenimiento y Limpieza</h3>
+      <p>Realizamos limpieza física interna y externa, además de optimización del software para que tu PC funcione como nueva.</p>
+    </div>
+    <div class="service-card">
+      <img src="https://cdn-icons-png.flaticon.com/512/2721/2721297.png" alt="Cambio de SO">
+      <h3>Cambio de Sistemas Operativos</h3>
+      <p>Instalamos y configuramos Windows, Linux o sistemas duales con controladores y programas esenciales listos para usar.</p>
+    </div>
+    <div class="service-card">
+      <img src="https://cdn-icons-png.flaticon.com/512/3242/3242257.png" alt="Reparación">
+      <h3>Reparación de Hardware</h3>
+      <p>Diagnóstico de fallas y reparación de placas madre, fuentes, discos duros y más, con repuestos de calidad.</p>
+    </div>
+    <div class="service-card">
+      <img src="https://cdn-icons-png.flaticon.com/512/1055/1055646.png" alt="Software">
+      <h3>Instalación de Programas</h3>
+      <p>Desde suites de oficina hasta programas de diseño, edición y gaming, dejamos tu PC lista para trabajar o jugar.</p>
+    </div>
+    <div class="service-card">
+      <img src="https://cdn-icons-png.flaticon.com/512/3375/3375285.png" alt="Backup">
+      <h3>Respaldo y Recuperación de Datos</h3>
+      <p>Recuperamos información valiosa y configuramos sistemas de respaldo automáticos para proteger tus archivos.</p>
+    </div>
+  </section>
+
+  <!-- ==== CONTACTO ==== -->
+  <section class="contact" id="contacto">
+    <h2>Contacto</h2>
+    <p>Email: <a href="mailto:casasco12@gmail.com" style="color:#0ff;">casasco12@gmail.com</a></p>
+    <p>Teléfono: <a href="tel:2364598498" style="color:#0ff;">2364598498</a></p>
+  </section>
+
+  <!-- ==== FOOTER ==== -->
+  <footer>
+    <p>© 2025 A Tu Servicio - Todos los derechos reservados.</p>
+  </footer>
+
+  <!-- ==== SCRIPT DE ANIMACIÓN ==== -->
+  <script>
+    const cards = document.querySelectorAll('.service-card');
+    const revealOnScroll = () => {
+      const triggerBottom = window.innerHeight * 0.85;
+      cards.forEach(card => {
+        const cardTop = card.getBoundingClientRect().top;
+        if (cardTop < triggerBottom) {
+          card.classList.add('visible');
+        }
+      });
+    };
+    window.addEventListener('scroll', revealOnScroll);
+    revealOnScroll();
+  </script>
+</body>
+</html>
